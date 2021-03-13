@@ -15,7 +15,7 @@
 1-xpath for Selenium 001--> //div[@id='abc']/a[1]
 2-xpath for Selenium 002--> //div[@id='abc']/a[2]
 3-xpath for Selenium 003--> //div[@id='abc']/a[3]
----------------------------------------------------
+
 
 
 2nd way-By using 3rd party party Tool(AutoIT)
