@@ -1,4 +1,4 @@
-que - how to automate when you dont find ID / 3 object with no id and similar classname
+# que - how to automate when you dont find ID / 3 object with no id and similar classname
 
 ans-  for example we have-
      <div id="abc">
