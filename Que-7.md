@@ -6,6 +6,10 @@
         <a href="/" class="Home" >Selenium</a>
         <a href="/" class="Home" >Selenium</a>
     </div>
+
+
+
+
 ----------------------------------------------------
 1st way-By using indexing
 1-xpath for Selenium 001--> //div[@id='abc']/a[1]
